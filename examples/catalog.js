@@ -93,6 +93,7 @@ export const examples = [
   {
     id: 'binaural-beats', title: 'Binaural beats', category: 'Illusions', job: 'Explore', mode: 'audio',
     description: 'Send nearby frequencies to opposite ears and hear their difference.',
+    about: { '@type': 'DefinedTerm', '@id': 'https://w3id.org/sstim/vocab#techBinauralBeats', name: 'Binaural beats' },
     graph: '2 Oscillators → hard L/R pan → Destination', input: 'Carrier, frequency difference', output: 'Stereo audio',
     apis: ['AudioContext', 'StereoPannerNode'], command: 'npx web-audio-api binaural-beats 200 10 10s',
     warning: 'Headphones are required for channel isolation; no health effect is claimed.',
@@ -108,6 +109,7 @@ export const examples = [
   {
     id: 'beating', title: 'Beating', category: 'Illusions', job: 'Explore', mode: 'audio',
     description: 'Hear amplitude beating produced by two nearby frequencies.',
+    about: { '@type': 'DefinedTerm', '@id': 'https://w3id.org/sstim/vocab#techMonauralBeats', name: 'Monaural beats' },
     graph: '2 nearby Oscillators → Gain → Destination', input: 'Carrier, frequency difference', output: 'Beating tone',
     apis: ['AudioContext', 'OscillatorNode'], command: 'npx web-audio-api beating 440 3 5s',
     seo: 'This is an acoustic beating demo: two nearby frequencies played together produce an audible beat, a slow pulsing at the rate of their difference. Try it in the browser to hear the beat frequency directly, or generate the same two-oscillator signal from the Node CLI.',
