@@ -132,6 +132,7 @@ function examplePage(example) {
     '@type': 'SoftwareSourceCode',
     name: `${example.title}: web-audio-api example`,
     description: example.description,
+    about: example.about,
     url: `${baseUrl}examples/${example.id}/`,
     codeRepository: `https://github.com/audiojs/web-audio-api/blob/master/examples/graphs/${example.id}.js`,
     programmingLanguage: 'JavaScript',
